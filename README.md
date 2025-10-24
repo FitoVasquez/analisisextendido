@@ -12,6 +12,4 @@ Este proyecto analiza datos productivos de una finca lechera para evaluar la rel
   - Análisis de correlaciones.
   - Visualizaciones (histogramas, dispersión, series temporales).
   - Modelo de regresión lineal simple.
-- **`farm_milk_production.csv`** → Dataset base (registros diarios o semanales).
-- **`resumen_semanal_productivo.csv`** → Archivo generado con promedios y eficiencia semanal.
-- **`app_dash.py`** → Dashboard interactivo en Dash/Plotly para visualizar métricas en tiempo real.
+- **`farm_milk_production.csv`** → Dataset base (registros diarios y semanales)
